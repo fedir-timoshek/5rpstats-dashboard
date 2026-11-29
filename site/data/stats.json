@@ -10063,9 +10063,9 @@
       "date": "2026-11-29",
       "isPartial": true,
       "online": {
-        "max": 2123,
+        "max": 2221,
         "min": 347,
-        "samples": 32
+        "samples": 34
       },
       "profitIntervals": {
         "barbershop": [
@@ -10148,6 +10148,11 @@
             "from": "2026-11-29T12:18:05Z",
             "profit": 2419,
             "to": "2026-11-29T13:18:00Z"
+          },
+          {
+            "from": "2026-11-29T13:18:00Z",
+            "profit": 11407,
+            "to": "2026-11-29T14:18:13Z"
           }
         ],
         "gas": [],
@@ -10231,28 +10236,33 @@
             "from": "2026-11-29T12:18:09Z",
             "profit": 584,
             "to": "2026-11-29T13:18:04Z"
+          },
+          {
+            "from": "2026-11-29T13:18:04Z",
+            "profit": 1431,
+            "to": "2026-11-29T14:18:17Z"
           }
         ]
       },
       "profitSamples": {
-        "barbershop": 16,
+        "barbershop": 17,
         "gas": 0,
-        "store13": 16
+        "store13": 17
       },
       "profits": {
-        "barbershop": 59831,
+        "barbershop": 71238,
         "gas": null,
-        "store13": 100886
+        "store13": 102317
       }
     }
   ],
-  "generatedAt": "2026-11-29T13:18:15.597140Z",
+  "generatedAt": "2026-11-29T14:18:32.105532Z",
   "schemaVersion": 2,
   "sourceStatus": {
     "barbershop": {
-      "lastObservedAt": "2026-11-29T13:18:00Z",
-      "observations": 1937,
-      "profitSamples": 1936
+      "lastObservedAt": "2026-11-29T14:18:13Z",
+      "observations": 1938,
+      "profitSamples": 1937
     },
     "gas": {
       "lastObservedAt": "2026-11-08T15:17:51Z",
@@ -10260,9 +10270,9 @@
       "profitSamples": 1473
     },
     "store13": {
-      "lastObservedAt": "2026-11-29T13:18:04Z",
-      "observations": 1873,
-      "profitSamples": 1872
+      "lastObservedAt": "2026-11-29T14:18:17Z",
+      "observations": 1874,
+      "profitSamples": 1873
     }
   },
   "timezoneLabel": "Europe/Moscow (UTC+3)"
