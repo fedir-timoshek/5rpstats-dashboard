@@ -9824,9 +9824,9 @@
       "date": "2026-12-29",
       "isPartial": true,
       "online": {
-        "max": 2914,
+        "max": 2918,
         "min": 620,
-        "samples": 38
+        "samples": 40
       },
       "profitIntervals": {
         "barbershop": [
@@ -9924,6 +9924,11 @@
             "from": "2026-12-29T15:17:37Z",
             "profit": 12518,
             "to": "2026-12-29T16:17:25Z"
+          },
+          {
+            "from": "2026-12-29T16:17:25Z",
+            "profit": 11992,
+            "to": "2026-12-29T17:17:30Z"
           }
         ],
         "gas": [],
@@ -10022,28 +10027,33 @@
             "from": "2026-12-29T15:17:42Z",
             "profit": 3316,
             "to": "2026-12-29T16:17:29Z"
+          },
+          {
+            "from": "2026-12-29T16:17:29Z",
+            "profit": -6268,
+            "to": "2026-12-29T17:17:34Z"
           }
         ]
       },
       "profitSamples": {
-        "barbershop": 19,
+        "barbershop": 20,
         "gas": 0,
-        "store13": 19
+        "store13": 20
       },
       "profits": {
-        "barbershop": 103855,
+        "barbershop": 115847,
         "gas": null,
-        "store13": 53665
+        "store13": 47397
       }
     }
   ],
-  "generatedAt": "2026-12-29T16:18:21.951758Z",
+  "generatedAt": "2026-12-29T17:18:53.876952Z",
   "schemaVersion": 2,
   "sourceStatus": {
     "barbershop": {
-      "lastObservedAt": "2026-12-29T16:17:25Z",
-      "observations": 2657,
-      "profitSamples": 2656
+      "lastObservedAt": "2026-12-29T17:17:30Z",
+      "observations": 2658,
+      "profitSamples": 2657
     },
     "gas": {
       "lastObservedAt": "2026-11-08T15:17:51Z",
@@ -10051,9 +10061,9 @@
       "profitSamples": 1473
     },
     "store13": {
-      "lastObservedAt": "2026-12-29T16:17:29Z",
-      "observations": 2590,
-      "profitSamples": 2589
+      "lastObservedAt": "2026-12-29T17:17:34Z",
+      "observations": 2591,
+      "profitSamples": 2590
     }
   },
   "timezoneLabel": "Europe/Moscow (UTC+3)"
