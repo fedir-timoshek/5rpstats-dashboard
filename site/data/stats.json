@@ -9826,7 +9826,7 @@
       "online": {
         "max": 2195,
         "min": 620,
-        "samples": 24
+        "samples": 26
       },
       "profitIntervals": {
         "barbershop": [
@@ -9889,6 +9889,11 @@
             "from": "2026-12-29T08:17:33Z",
             "profit": 2775,
             "to": "2026-12-29T09:17:32Z"
+          },
+          {
+            "from": "2026-12-29T09:17:32Z",
+            "profit": 1725,
+            "to": "2026-12-29T10:17:38Z"
           }
         ],
         "gas": [],
@@ -9952,28 +9957,33 @@
             "from": "2026-12-29T08:17:37Z",
             "profit": 2085,
             "to": "2026-12-29T09:17:36Z"
+          },
+          {
+            "from": "2026-12-29T09:17:36Z",
+            "profit": 2410,
+            "to": "2026-12-29T10:17:44Z"
           }
         ]
       },
       "profitSamples": {
-        "barbershop": 12,
+        "barbershop": 13,
         "gas": 0,
-        "store13": 12
+        "store13": 13
       },
       "profits": {
-        "barbershop": 47127,
+        "barbershop": 48852,
         "gas": null,
-        "store13": 25071
+        "store13": 27481
       }
     }
   ],
-  "generatedAt": "2026-12-29T09:17:46.148085Z",
+  "generatedAt": "2026-12-29T10:18:13.564825Z",
   "schemaVersion": 2,
   "sourceStatus": {
     "barbershop": {
-      "lastObservedAt": "2026-12-29T09:17:32Z",
-      "observations": 2650,
-      "profitSamples": 2649
+      "lastObservedAt": "2026-12-29T10:17:38Z",
+      "observations": 2651,
+      "profitSamples": 2650
     },
     "gas": {
       "lastObservedAt": "2026-11-08T15:17:51Z",
@@ -9981,9 +9991,9 @@
       "profitSamples": 1473
     },
     "store13": {
-      "lastObservedAt": "2026-12-29T09:17:36Z",
-      "observations": 2583,
-      "profitSamples": 2582
+      "lastObservedAt": "2026-12-29T10:17:44Z",
+      "observations": 2584,
+      "profitSamples": 2583
     }
   },
   "timezoneLabel": "Europe/Moscow (UTC+3)"
